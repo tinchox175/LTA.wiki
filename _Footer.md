@@ -1,0 +1,1 @@
+apretas botones y copia
